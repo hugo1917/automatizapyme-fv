@@ -1,0 +1,15 @@
+{
+  "name": "AutomatizaPyme",
+  "short_name": "AutomatizaPyme",
+  "description": "Inventario, ventas y pedidos para tu negocio. Vende aunque se vaya el internet.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F8FC",
+  "theme_color": "#3B6CF6",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
